@@ -302,7 +302,7 @@ const LandingPage = () => {
               <p className="body-small">For growing companies</p>
             </div>
             <div className="pricing-price">
-              <span className="price-amount">$799</span>
+              <span className="price-amount">$899</span>
               <span className="price-period">/month</span>
             </div>
             <ul className="pricing-features">
