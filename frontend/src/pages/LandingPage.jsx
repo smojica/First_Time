@@ -318,7 +318,7 @@ const LandingPage = () => {
 
           <div className="pricing-card">
             <div className="pricing-header">
-              <h3 className="heading-2">Enterprise</h3>
+              <h3 className="heading-2">Small/Medium Size Business</h3>
               <p className="body-small">For large organizations</p>
             </div>
             <div className="pricing-price">
