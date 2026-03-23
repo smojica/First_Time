@@ -316,7 +316,6 @@ const LandingPage = () => {
               <li><Check size={18} /> Custom Email Solutions</li>
               <li><Check size={18} /> Remote Support</li>
               <li><Check size={18} /> EDR (Endpoint Detection & Response)*</li>
-              <li className="!opacity-[0%]"><Check size={18} /> </li>
               <li><Check size={18} /> Anti-virus Protection</li>
             </ul>
             <button className="btn-primary pricing-btn">Get Started</button>
