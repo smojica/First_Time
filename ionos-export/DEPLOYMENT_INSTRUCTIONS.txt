@@ -1,0 +1,83 @@
+========================================
+IONOS DEPLOYMENT INSTRUCTIONS
+Simpletechnology.net Landing Page
+========================================
+
+WHAT YOU HAVE:
+--------------
+All files in this folder are ready to upload to IONOS.
+
+DEPLOYMENT STEPS:
+-----------------
+
+1. LOG INTO IONOS
+   - Go to https://www.ionos.com
+   - Log into your account
+   - Navigate to your hosting package
+
+2. ACCESS FILE MANAGER OR FTP
+   Option A - IONOS File Manager:
+   - Go to Hosting → File Manager
+   - Navigate to your web root (usually 'public_html' or 'htdocs')
+   
+   Option B - FTP/SFTP:
+   - Use FileZilla or similar FTP client
+   - Connect using IONOS FTP credentials
+   - Navigate to web root directory
+
+3. UPLOAD ALL FILES
+   - Upload ALL files and folders from this export package
+   - Maintain the folder structure (especially /static folder)
+   - Ensure index.html is in the root of your web directory
+
+4. FILE STRUCTURE ON IONOS
+   Your web root should look like:
+   /public_html/ (or /htdocs/)
+   ├── index.html
+   ├── asset-manifest.json
+   ├── favicon.ico
+   ├── logo192.png
+   ├── logo512.png
+   ├── manifest.json
+   ├── robots.txt
+   └── static/
+       ├── css/
+       │   └── main.*.css
+       ├── js/
+       │   └── main.*.js
+       └── media/
+
+5. TEST YOUR WEBSITE
+   - Visit your domain (e.g., https://yourdomain.com)
+   - Your landing page should load immediately
+   - Test navigation, buttons, and responsive design
+
+TROUBLESHOOTING:
+---------------
+
+Problem: Blank page or 404 errors
+Solution: Ensure index.html is in the correct root directory
+
+Problem: Images not loading
+Solution: Check that the /static folder uploaded correctly
+
+Problem: CSS not applying
+Solution: Clear browser cache and check /static/css folder exists
+
+IMPORTANT NOTES:
+---------------
+- This is a STATIC website (no server-side code needed)
+- Works on any basic IONOS hosting plan
+- No database or PHP required
+- All contact form buttons currently scroll to sections (no backend yet)
+
+NEED BACKEND FEATURES?
+---------------------
+To add working contact forms or email notifications:
+- Return to Emergent platform
+- Request backend integration
+- We'll add API endpoints and email functionality
+
+For support, contact: support@simpletechnology.net
+
+========================================

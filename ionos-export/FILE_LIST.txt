@@ -1,0 +1,10 @@
+/app/ionos-export/index.html
+/app/ionos-export/DEPLOYMENT_INSTRUCTIONS.txt
+/app/ionos-export/static/js/main.efaf432e.js
+/app/ionos-export/static/js/main.efaf432e.js.LICENSE.txt
+/app/ionos-export/static/js/main.efaf432e.js.map
+/app/ionos-export/static/css/main.148510c2.css
+/app/ionos-export/static/css/main.148510c2.css.map
+/app/ionos-export/README.md
+/app/ionos-export/asset-manifest.json
+/app/ionos-export/FILE_LIST.txt
