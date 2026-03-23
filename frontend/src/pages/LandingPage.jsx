@@ -383,7 +383,6 @@ const LandingPage = () => {
             <ul className="footer-links">
               <li><a href="#how-it-works">How It Works</a></li>
               <li><a href="#pricing">Pricing</a></li>
-              <li><a href="#demo">Demo</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
