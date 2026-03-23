@@ -329,7 +329,7 @@ const LandingPage = () => {
               <li><Check size={18} /> Dedicated Server Management</li>
               <li><Check size={18} /> Real-time Backup & Recovery</li>
               <li><Check size={18} /> 24/7 Dedicated Support</li>
-              <li><Check size={18} /> 100+ Users</li>
+              <li><Check size={18} /> 100 Users to Unlimited*</li>
               <li><Check size={18} /> Custom Integration</li>
               <li><Check size={18} /> On-site Support Available*</li>
             </ul>
