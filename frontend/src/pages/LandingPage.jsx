@@ -21,10 +21,10 @@ const LandingPage = () => {
           <div className="dark-logo">Simpletechnology.net</div>
         </div>
         
-        <button 
+        <button
           className="mobile-menu-toggle"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
 
@@ -71,10 +71,10 @@ const LandingPage = () => {
             </div>
           </div>
           <div className="hero-image">
-            <img 
-              src="https://images.unsplash.com/photo-1691435828932-911a7801adfb" 
-              alt="IT Infrastructure"
-            />
+            <img
+              src="https://images.unsplash.com/photo-1691435828932-911a7801adfb"
+              alt="IT Infrastructure" />
+
           </div>
         </div>
       </section>
@@ -93,11 +93,11 @@ const LandingPage = () => {
             <div className="service-icon">
               <Shield size={40} />
             </div>
-            <img 
-              src="https://images.unsplash.com/photo-1768224656445-33d078c250b7" 
+            <img
+              src="https://images.unsplash.com/photo-1768224656445-33d078c250b7"
               alt="Firewall Security"
-              className="service-image"
-            />
+              className="service-image" />
+
             <h3 className="heading-2">Firewall Protection</h3>
             <p className="body-medium">
               Advanced firewall configuration and management to protect your network from cyber threats and unauthorized access.
@@ -113,11 +113,11 @@ const LandingPage = () => {
             <div className="service-icon">
               <Server size={40} />
             </div>
-            <img 
-              src="https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg" 
+            <img
+              src="https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg"
               alt="Server Management"
-              className="service-image"
-            />
+              className="service-image" />
+
             <h3 className="heading-2">Server Management</h3>
             <p className="body-medium">
               Professional server setup, maintenance, and optimization for maximum performance and reliability.
@@ -133,11 +133,11 @@ const LandingPage = () => {
             <div className="service-icon">
               <Database size={40} />
             </div>
-            <img 
-              src="https://images.unsplash.com/photo-1667984390553-7f439e6ae401" 
+            <img
+              src="https://images.unsplash.com/photo-1667984390553-7f439e6ae401"
               alt="Data Backup"
-              className="service-image"
-            />
+              className="service-image" />
+
             <h3 className="heading-2">Data Backup</h3>
             <p className="body-medium">
               Automated backup solutions with secure cloud storage to ensure your data is always protected and recoverable.
@@ -153,11 +153,11 @@ const LandingPage = () => {
             <div className="service-icon">
               <Mail size={40} />
             </div>
-            <img 
-              src="https://images.unsplash.com/photo-1560692901-45d529ed05bf" 
+            <img
+              src="https://images.unsplash.com/photo-1560692901-45d529ed05bf"
               alt="Email Setup"
-              className="service-image"
-            />
+              className="service-image" />
+
             <h3 className="heading-2">Email Solutions</h3>
             <p className="body-medium">
               Professional email setup and management with spam protection, encryption, and seamless integration.
@@ -232,10 +232,10 @@ const LandingPage = () => {
 
         <div className="demo-grid">
           <div className="demo-item">
-            <img 
-              src="https://images.unsplash.com/photo-1584291527908-033f4d6542c8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxjb21wdXRlciUyMHNjcmVlbiUyMGRhdGF8ZW58MHx8fHwxNzc0MjI2ODk5fDA&ixlib=rb-4.1.0&q=85" 
-              alt="Monitoring Dashboard"
-            />
+            <img
+              src="https://images.unsplash.com/photo-1584291527908-033f4d6542c8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxjb21wdXRlciUyMHNjcmVlbiUyMGRhdGF8ZW58MHx8fHwxNzc0MjI2ODk5fDA&ixlib=rb-4.1.0&q=85"
+              alt="Monitoring Dashboard" />
+
             <div className="demo-caption">
               <h4 className="heading-3">Real-time Monitoring Dashboard</h4>
               <p className="body-small">Track system performance and security metrics</p>
@@ -243,10 +243,10 @@ const LandingPage = () => {
           </div>
 
           <div className="demo-item">
-            <img 
-              src="https://images.pexels.com/photos/5380618/pexels-photo-5380618.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
-              alt="Security Interface"
-            />
+            <img
+              src="https://images.pexels.com/photos/5380618/pexels-photo-5380618.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+              alt="Security Interface" />
+
             <div className="demo-caption">
               <h4 className="heading-3">Advanced Security Controls</h4>
               <p className="body-small">Comprehensive firewall and threat protection</p>
@@ -254,10 +254,10 @@ const LandingPage = () => {
           </div>
 
           <div className="demo-item">
-            <img 
-              src="https://images.pexels.com/photos/6804606/pexels-photo-6804606.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" 
-              alt="Workspace"
-            />
+            <img
+              src="https://images.pexels.com/photos/6804606/pexels-photo-6804606.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+              alt="Workspace" />
+
             <div className="demo-caption">
               <h4 className="heading-3">Professional Setup</h4>
               <p className="body-small">Enterprise-grade infrastructure management</p>
@@ -282,7 +282,7 @@ const LandingPage = () => {
               <p className="body-small">Perfect for small businesses</p>
             </div>
             <div className="pricing-price">
-              <span className="price-amount">$299</span>
+              <span className="price-amount">$499</span>
               <span className="price-period">/month</span>
             </div>
             <ul className="pricing-features">
@@ -302,7 +302,7 @@ const LandingPage = () => {
               <p className="body-small">For growing companies</p>
             </div>
             <div className="pricing-price">
-              <span className="price-amount">$599</span>
+              <span className="price-amount">$799</span>
               <span className="price-period">/month</span>
             </div>
             <ul className="pricing-features">
@@ -392,8 +392,8 @@ const LandingPage = () => {
           <p className="body-small">© 2024 Simpletechnology.net. All rights reserved.</p>
         </div>
       </footer>
-    </div>
-  );
+    </div>);
+
 };
 
 export default LandingPage;
