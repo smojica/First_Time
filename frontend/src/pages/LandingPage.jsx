@@ -43,7 +43,7 @@ const LandingPage = () => {
       <section className="hero-section">
         <div className="hero-content">
           <div className="hero-text">
-            <h1 className="display-huge">Enterprise IT Services Made Simple</h1>
+            <h1 className="display-huge">IT Services Made Simple</h1>
             <p className="body-large hero-description">
               Professional IT management, firewall protection, server maintenance, and email solutions for growing businesses.
             </p>
@@ -65,8 +65,8 @@ const LandingPage = () => {
                 <div className="stat-label">Support</div>
               </div>
               <div className="stat-item">
-                <div className="stat-number">500+</div>
-                <div className="stat-label">Clients</div>
+                <div className="stat-number"></div>
+                <div className="stat-label"></div>
               </div>
             </div>
           </div>
