@@ -390,7 +390,6 @@ const LandingPage = () => {
           <div className="footer-section">
             <h4 className="heading-3">Contact</h4>
             <p className="body-small">support@simpletechnology.net</p>
-            <p className="body-small">1-800-SIMPLE-IT</p>
           </div>
         </div>
         
