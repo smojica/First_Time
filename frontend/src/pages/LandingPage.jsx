@@ -315,6 +315,9 @@ const LandingPage = () => {
               <li><Check size={18} /> Up to 30 Users</li>
               <li><Check size={18} /> Custom Email Solutions</li>
               <li><Check size={18} /> Remote Support</li>
+              <li><Check size={18} /> EDR (Endpoint Detection & Response)</li>
+              <li><Check size={18} /> Cyber Security</li>
+              <li><Check size={18} /> Anti-virus Protection</li>
             </ul>
             <button className="btn-primary pricing-btn">Get Started</button>
           </div>
@@ -336,6 +339,9 @@ const LandingPage = () => {
               <li><Check size={18} /> Custom Integration</li>
               <li><Check size={18} /> On-site Support Available*</li>
               <li><Check size={18} /> Remote Support</li>
+              <li><Check size={18} /> EDR (Endpoint Detection & Response)</li>
+              <li><Check size={18} /> Cyber Security</li>
+              <li><Check size={18} /> Anti-virus Protection</li>
             </ul>
             <button className="btn-secondary pricing-btn">Contact Sales</button>
           </div>
