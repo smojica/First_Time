@@ -313,6 +313,7 @@ const LandingPage = () => {
               <li><Check size={18} /> Priority Phone Support</li>
               <li><Check size={18} /> Up to 30 Users</li>
               <li><Check size={18} /> Custom Email Solutions</li>
+              <li><Check size={18} /> Remote Support</li>
             </ul>
             <button className="btn-primary pricing-btn">Get Started</button>
           </div>
