@@ -31,7 +31,6 @@ const LandingPage = () => {
         <nav className={`dark-nav ${mobileMenuOpen ? 'mobile-open' : ''}`}>
           <a href="#services" onClick={() => scrollToSection('services')} className="dark-nav-link">Services</a>
           <a href="#how-it-works" onClick={() => scrollToSection('how-it-works')} className="dark-nav-link">How It Works</a>
-          <a href="#demo" onClick={() => scrollToSection('demo')} className="dark-nav-link">Demo</a>
           <a href="#pricing" onClick={() => scrollToSection('pricing')} className="dark-nav-link">Pricing</a>
           <button className="btn-primary" onClick={() => scrollToSection('contact')}>
             Get Started <ArrowRight size={20} />
