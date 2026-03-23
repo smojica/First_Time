@@ -307,10 +307,10 @@ const LandingPage = () => {
             </div>
             <ul className="pricing-features">
               <li><Check size={18} /> Advanced Firewall Protection</li>
-              <li><Check size={18} /> 24/7 Server Management</li>
+              <li><Check size={18} /> 9-to-5 Support</li>
               <li><Check size={18} /> Daily Automated Backups</li>
               <li><Check size={18} /> Priority Phone Support</li>
-              <li><Check size={18} /> Up to 50 Users</li>
+              <li><Check size={18} /> Up to 30 Users</li>
               <li><Check size={18} /> Custom Email Solutions</li>
             </ul>
             <button className="btn-primary pricing-btn">Get Started</button>
