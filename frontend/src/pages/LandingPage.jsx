@@ -291,6 +291,7 @@ const LandingPage = () => {
               <li><Check size={18} /> Weekly Backups</li>
               <li><Check size={18} /> 15 Email or Phone Support per incidents</li>
               <li><Check size={18} /> Up to 10 Users</li>
+              <li><Check size={18} /> Basic Email Setup</li>
             </ul>
             <button className="btn-secondary pricing-btn">Get Started</button>
           </div>
