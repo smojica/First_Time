@@ -292,6 +292,7 @@ const LandingPage = () => {
               <li><Check size={18} /> 15 Email or Phone Support per incidents</li>
               <li><Check size={18} /> Up to 10 Users</li>
               <li><Check size={18} /> Basic Email Setup</li>
+              <li><Check size={18} /> Remote Support</li>
             </ul>
             <button className="btn-secondary pricing-btn">Get Started</button>
           </div>
@@ -334,6 +335,7 @@ const LandingPage = () => {
               <li><Check size={18} /> 100 Users to Unlimited*</li>
               <li><Check size={18} /> Custom Integration</li>
               <li><Check size={18} /> On-site Support Available*</li>
+              <li><Check size={18} /> Remote Support</li>
             </ul>
             <button className="btn-secondary pricing-btn">Contact Sales</button>
           </div>
